@@ -1,0 +1,1 @@
+Kajsa går i 2:an i gymnasiet och pluggar ekonomi. Hon och hennes vänner går i en skola som slutar sent och förväntar att elever arbetar valfriligt
