@@ -1,0 +1,10 @@
+Vad för stort resturang är det?
+
+Jag tänkte göra en resturang för ungdomar som studerar. Jag tänkte att ungdomarna skulle vara från 16 till 20. Det stoppar på 20 för att jag tror att dem ungdomarna skulle gå till andra ställen och tycka att våran är för barnslig. Vi bryr oss inte så mycket om dem under 16 för att dem brukar inte ha mycket egna pengar och är inga som man kan känna mycket på.
+
+Vad skiljer restaurangen från andra restauranger?
+
+Denna restaurang har starkare färger som ger en bra stämning för ungdomar. Restaurangen har den sortens music som ungdomarna gillar (men inget för hypat för att restaurangen vill bespara lugnet för de som vill ha lugn och ro). Denna resturang har tidningar med Buzzfeed liknande humor som ungdomar gillar. I sånna tidningar finns det delar om nyheter, kändisar, nya saker som kommer som t.ex. en ny film som kommer på bio. Dem här tidningarna är lite larvigare än nyhetstidningar men seriösare än tidningar man hade i 12års ålder t.ex: KP. Restaurangens bord är inte bara designade för att äta utan också för att plugga. Såklart så har restaurangen wifi för de som behöver.
+
+Restaurangen säljer kebab, pizza och hamburgare och andra klassiska resturang mat. Men skillnaden med denna Restaurang och snabbmats restauranger är att denna behåller mer lyx en andra.
+
