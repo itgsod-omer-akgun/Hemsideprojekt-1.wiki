@@ -1,1 +1,3 @@
-Kajsa går i 2:an i gymnasiet och pluggar ekonomi. Hon och hennes vänner går i en skola som slutar sent och förväntar att elever arbetar valfriligt
+Kajsa 17år går i 2:an i gymnasiet och pluggar ekonomi. Hon och hennes vänner går i en skola som slutar tidigt och förväntar att elever arbetar på egen hand. 
+
+Hemma så har hon två yngre syskon 12 och 10år så hon har svårt att arbeta medan skriker åt varandra och ibland åt henne. Hennes skola har ett bibliotek men dem har för många regler som att man inte får ha någon mat/dricka där. Dem har också små dåliga bord med osköna stolar. Dem har wifi men har bannat hemsidor som facebook och tumblr som Kajsa använder väldigt mycket. Man måste också vara medlem i biblioteket för att connecta med wifi men ibland buggar det upp och man måste connecta om igen.
