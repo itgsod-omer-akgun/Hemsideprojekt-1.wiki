@@ -17,3 +17,8 @@ Hemma så har hon två yngre syskon 12 och 10år så hon har svårt att arbeta m
 # Scenario #1
 
 Kajsa ska ha ett prov om 3 dagar och har inte tränat något. Hon och hennes vänner skulle vilja arbeta tillsammans. Dem testade plugga på Skype men Kajsa märkte att hon skulle arbeta bättre själv. Hon gick till Restaurangen som en av hennes vänner hade velat att dem skulle plugga i. Där arbetade dem bättre än dem annars skulle kunna göra.
+
+# Mockup #1
+
+![mat-sidan](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/mat.png)
+
