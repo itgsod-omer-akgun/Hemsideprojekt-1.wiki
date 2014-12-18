@@ -30,3 +30,4 @@ Kajsa ska ha ett prov om 3 dagar och har inte tränat något. Hon och hennes vä
 --------------------------------------------------------------------------------------------------------------------
 ![flödesschema](https://raw.githubusercontent.com/itgsod-omer-akgun/Hemsideprojekt-1/master/misc/fl%C3%B6desschema%231.png)
 --------------------------------------------------------------------------------------------------------------------
+Planeringen har blivit kollad av Dennis och Robin
