@@ -1,4 +1,5 @@
-# Vad för stort resturang är det?
+# Planering
+## Vad för stort resturang är det?
 
 Jag tänkte göra en resturang för ungdomar som studerar. Jag tänkte att ungdomarna skulle vara från 16 till 20. Det stoppar på 20 för att jag tror att dem ungdomarna skulle gå till andra ställen och tycka att våran är för barnslig. Vi bryr oss inte så mycket om dem under 16 för att dem brukar inte ha mycket egna pengar och är inga som man kan känna mycket på.
 
@@ -8,17 +9,17 @@ Denna restaurang har starkare färger som ger en bra stämning för ungdomar. Re
 
 Restaurangen säljer kebab, pizza och hamburgare och andra klassiska resturang mat. Men skillnaden med denna Restaurang och snabbmats restauranger är att denna behåller mer lyx en andra.
 
-# Personas #1 (kajsa)
+## Personas #1 (kajsa)
 
 Kajsa 17 år och går i 2:an i gymnasiet och pluggar ekonomi. Hon och hennes vänner går i en skola som slutar tidigt och förväntar att elever arbetar på egen hand. 
 
 Hemma så har hon två yngre syskon 12 och 10år så hon har svårt att arbeta medan skriker åt varandra och ibland åt henne. Hennes skola har ett bibliotek men dem har för många regler som att man inte får ha någon mat/dricka där. Dem har också små dåliga bord med osköna stolar. Dem har wifi men har blockat hemsidor som Facebook och Tumblr som Kajsa använder väldigt mycket. Man måste också vara medlem i biblioteket för att ansluta till wifi men ibland buggar det upp och man måste ansluta om igen.
 
-# Scenario #1
+## Scenario #1
 
 Kajsa ska ha ett prov om 3 dagar och har inte tränat något. Hon och hennes vänner skulle vilja arbeta tillsammans. Dem testade plugga på Skype men Kajsa märkte att hon skulle arbeta bättre själv. Hon blev tipsad av en vän att det finns en restaurang som heter Tranan som ligger nära deras skola och är ett bra ställe att plugga samtidigt som man äter. Hon använder hemsidan för att se vilka tider det är öppet och vilka maträtter det finns där för extra information som hemsidan ger en lätt. Hon gick till restaurangen och där arbetade dem bättre än dem annars skulle kunna göra.
 
-# Mockup #1
+## Mockup #1
 ![Index](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/index.png)
 --------------------------------------------------------------------------------------------------------------------
 ![Schema](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/schema.png)
