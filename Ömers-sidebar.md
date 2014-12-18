@@ -27,3 +27,5 @@ Kajsa ska ha ett prov om 3 dagar och har inte tränat något. Hon och hennes vä
 --------------------------------------------------------------------------------------------------------------------
 ![Om oss](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/om-oss.png)
 --------------------------------------------------------------------------------------------------------------------
+![flödesschema](https://raw.githubusercontent.com/itgsod-omer-akgun/Hemsideprojekt-1/master/misc/fl%C3%B6desschema%231.png)
+--------------------------------------------------------------------------------------------------------------------
