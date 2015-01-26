@@ -22,14 +22,23 @@ Kajsa ska ha ett prov om 3 dagar och har inte tränat något. Hon och hennes vä
 ## Mockup #1
 ![Index](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/index.png)
 
-_Vi ändrade massor när vi gjorde hemsidan. Vi skrotade idéen om att lägga bilder på olika events som vi har efter som att vi inte hade gjort några och tänkte att man i framtiden skulle kunna uppdatera sidan och lägga in sånt efter att man gjort något kul._
+_26 januari 2015 - Vi ändrade massor när vi gjorde hemsidan. Vi skrotade idéen om att lägga bilder på olika events som vi har efter som att vi inte hade gjort några och tänkte att man i framtiden skulle kunna uppdatera sidan och lägga in sånt efter att man gjort något kul. Vi ändrade också en liten ändring med att lägga in en slider istället för en bild i mitten. En till liten ändring var att byta plats på menyn och "tranan" ikonen._
 
 --------------------------------------------------------------------------------------------------------------------
 ![Schema](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/schema.png)
+
+_26 januari 2015 - Inga ändringar här_
+
 --------------------------------------------------------------------------------------------------------------------
 ![Mat](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/mat.png)
+
+_26 januari 2015 - Vi la till en trevlig slider_
+
 --------------------------------------------------------------------------------------------------------------------
 ![Om oss](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/om-oss.png)
+
+_26 januari 2015 - Vi gjorde våra länkar till de sociala medierna färggladare_
+
 --------------------------------------------------------------------------------------------------------------------
 ![flödesschema](https://raw.githubusercontent.com/itgsod-omer-akgun/Hemsideprojekt-1/master/misc/fl%C3%B6desschema%231.png)
 --------------------------------------------------------------------------------------------------------------------
