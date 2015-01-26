@@ -21,6 +21,7 @@ Kajsa ska ha ett prov om 3 dagar och har inte tränat något. Hon och hennes vä
 
 ## Mockup #1
 ![Index](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/index.png)
+_Vi ändrade massor när vi gjorde hemsidan. Vi skrotade idéen om att lägga bilder på olika events som vi har efter som att vi inte hade gjort några och tänkte att man i framtiden skulle kunna uppdatera sidan och lägga in sånt efter att man gjort något kul._
 --------------------------------------------------------------------------------------------------------------------
 ![Schema](https://github.com/itgsod-omer-akgun/Hemsideprojekt-1/blob/master/misc/schema.png)
 --------------------------------------------------------------------------------------------------------------------
